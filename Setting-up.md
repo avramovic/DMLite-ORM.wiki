@@ -6,7 +6,7 @@ DMLite ORM is very easy to set up and use.
 
 All you need is [MY_Model.php](https://github.com/avramovic/DMLite-ORM/blob/master/application/core/MY_Model.php) file. Put it into your `application/core/` folder and start creating your models!
 
-> Note: If you have changed [subclass prefix](http://www.codeigniter.com/userguide3/general/core_classes.html?highlight=extending#extending-core-class) for custom classes, you will have to rename both the file to `YOURPREFIX_Model.php` and class itself to `YOURPREFIX_Model`!
+> Note: If you have changed [subclass prefix](http://www.codeigniter.com/userguide3/general/core_classes.html?highlight=prefix#extending-core-class) for custom classes, you will have to rename both the file to `YOURPREFIX_Model.php` and class itself to `YOURPREFIX_Model`!
 
 ## Tables
 
