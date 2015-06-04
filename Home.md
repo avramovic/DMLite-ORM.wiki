@@ -9,6 +9,9 @@ DMLite ORM is an [Object Relational Mapper](http://en.wikipedia.org/wiki/Object-
 * Relations and their integrity are automatically managed for you.
 * One to Many and Many to Many relations (fully) supported.
 * Select data in the style of [Active Record](http://www.codeigniter.com/userguide3/database/query_builder.html) (with or without Method Chaining).
+* In-table foreign-keys for singular relationships.
+* The ability to include data from singularly related objects.
+* The ability to query and include data from deep relationships.
 
 ## Hello World!
 
