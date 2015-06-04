@@ -144,3 +144,6 @@ class Author extends MY_Model {
 * model names must be in a `singular` form of table name (books->*Book*)
 * model file names are written in lowercase, e.g. `book.php`
 
+## Loading models
+
+Contrary to the old DataMapper which was loading all models automatically, here you must load them manually OR list them in `application/config/autoload.php`
