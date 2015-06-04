@@ -140,7 +140,7 @@ class Author extends MY_Model {
 
 ### Naming conventions
 
-* model names must be lowercase, with only the first letter uppercase, e.g. `Book`
+* model names must be lowercase, with only the first letter capitalized, e.g. `Book`
 * model names must be in a `singular` form of table name (books->*Book*)
-* model file names are written in lowercase: `modelname.php`
+* model file names are written in lowercase, e.g. `book.php`
 
