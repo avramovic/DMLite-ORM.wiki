@@ -59,7 +59,7 @@ The last row in this table is not correct because *Carlos Castaneda* wasn't even
 
 * table names must be lowercase, e.g. `books`
 * table names must be in a `plural` form of the model name (Book->*books*)
-* primary key must be named `id`
+* primary key must be named `id`, be of `INT` (BIGINT, or similar) data type and `AUTO_INCREMENT`
 * join table names are made by joining names of the tables it is joining, sorting them alphabetically, e.g. `authors_books`
 * foreign keys must be lowercase, with model name as a prefix, e.g. `book_id`
 
